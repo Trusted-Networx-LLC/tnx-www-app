@@ -16,7 +16,7 @@ That framing matters because a convenience store is not a smaller version of a b
 
 Start the design with an inventory of four groups.
 
-**Forecourt control.** The tank gauge and the forecourt controller that talk to the dispensers. These have the longest service lives and the least tolerance for a network change, because a controller that loses its path can stop the site from selling fuel.
+**Forecourt control.** The tank gauge and the forecourt controller that talk to the dispensers. A controller that loses its path can stop the site from selling fuel, so its link is the one to design first and change last.
 
 **The payment lane.** Terminals at the counter, plus any outdoor payment terminal. This is the group with the shortest acceptable outage.
 
@@ -52,7 +52,7 @@ Two details decide whether the failover works. The secondary path has to be test
 
 ## Where the copper still is
 
-Convenience stores are one of the last places where legacy copper survives, on an alarm panel, a vendor fax line, or a line the fuel equipment has always used. Check all three at every site. Those are the lines carriers are retiring, and they stay invisible because they keep working.
+Convenience stores still run legacy copper on an alarm panel, a vendor fax line, or a line the fuel equipment has always used. Check all three at every site. They stay invisible because they keep working, and a line that quiet is exactly the one to put on an inventory before a disconnection notice sets the deadline.
 
 Inventory them at the same time as the network design. [The copper sunset risk assessment](/tools/copper-sunset-risk) gives a quick read on which sites still depend on lines that are going away, which is faster than waiting for a disconnection notice to arrive with a deadline on it. If a line powers something the store cannot operate without, it belongs in the migration plan rather than the later column.
 
